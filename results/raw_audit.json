@@ -1,0 +1,268 @@
+[
+ {
+  "file": "Wednesday-workingHours.pcap_ISCX.csv",
+  "raw_rows": 692703,
+  "blank_rows": 0,
+  "rows": 692703,
+  "cols": 85,
+  "nan": {
+   "Flow Bytes/s": 1008
+  },
+  "posinf": {
+   "Flow Bytes/s": 289,
+   "Flow Packets/s": 1297
+  },
+  "neginf": {},
+  "negative": {
+   "Flow Duration": 21,
+   "Flow Bytes/s": 16,
+   "Flow Packets/s": 21,
+   "Flow IAT Mean": 21,
+   "Flow IAT Max": 21,
+   "Flow IAT Min": 749,
+   "Fwd IAT Min": 11,
+   "Fwd Header Length": 1,
+   "Fwd Header Length.1": 1,
+   "Init_Win_bytes_forward": 203253,
+   "Init_Win_bytes_backward": 335475,
+   "min_seg_size_forward": 1
+  },
+  "labels": {
+   "BENIGN": 440031,
+   "DoS Hulk": 231073,
+   "DoS GoldenEye": 10293,
+   "DoS slowloris": 5796,
+   "DoS Slowhttptest": 5499,
+   "Heartbleed": 11
+  },
+  "t_min": "2017-07-05 08:42:00",
+  "t_max": "2017-07-05 17:10:00"
+ },
+ {
+  "file": "Monday-WorkingHours.pcap_ISCX.csv",
+  "raw_rows": 529918,
+  "blank_rows": 0,
+  "rows": 529918,
+  "cols": 85,
+  "nan": {
+   "Flow Bytes/s": 64
+  },
+  "posinf": {
+   "Flow Bytes/s": 373,
+   "Flow Packets/s": 437
+  },
+  "neginf": {},
+  "negative": {
+   "Flow Duration": 15,
+   "Flow Bytes/s": 9,
+   "Flow Packets/s": 15,
+   "Flow IAT Mean": 15,
+   "Flow IAT Max": 15,
+   "Flow IAT Min": 512,
+   "Fwd Header Length": 23,
+   "Bwd Header Length": 17,
+   "Fwd Header Length.1": 23,
+   "Init_Win_bytes_forward": 224495,
+   "Init_Win_bytes_backward": 299094,
+   "min_seg_size_forward": 23
+  },
+  "labels": {
+   "BENIGN": 529918
+  },
+  "t_min": "2017-07-03 08:55:58",
+  "t_max": "2017-07-03 17:01:34"
+ },
+ {
+  "file": "Tuesday-WorkingHours.pcap_ISCX.csv",
+  "raw_rows": 445909,
+  "blank_rows": 0,
+  "rows": 445909,
+  "cols": 85,
+  "nan": {
+   "Flow Bytes/s": 201
+  },
+  "posinf": {
+   "Flow Bytes/s": 63,
+   "Flow Packets/s": 264
+  },
+  "neginf": {},
+  "negative": {
+   "Flow Duration": 17,
+   "Flow Packets/s": 17,
+   "Flow IAT Mean": 17,
+   "Flow IAT Max": 17,
+   "Flow IAT Min": 505,
+   "Fwd Header Length": 11,
+   "Bwd Header Length": 5,
+   "Fwd Header Length.1": 11,
+   "Init_Win_bytes_forward": 200128,
+   "Init_Win_bytes_backward": 256599,
+   "min_seg_size_forward": 11
+  },
+  "labels": {
+   "BENIGN": 432074,
+   "FTP-Patator": 7938,
+   "SSH-Patator": 5897
+  },
+  "t_min": "2017-07-04 08:53:00",
+  "t_max": "2017-07-04 17:00:00"
+ },
+ {
+  "file": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+  "raw_rows": 288602,
+  "blank_rows": 0,
+  "rows": 288602,
+  "cols": 85,
+  "nan": {
+   "Flow Bytes/s": 18
+  },
+  "posinf": {
+   "Flow Bytes/s": 189,
+   "Flow Packets/s": 207
+  },
+  "neginf": {},
+  "negative": {
+   "Flow Duration": 4,
+   "Flow Bytes/s": 4,
+   "Flow Packets/s": 4,
+   "Flow IAT Mean": 4,
+   "Flow IAT Max": 4,
+   "Flow IAT Min": 353,
+   "Init_Win_bytes_forward": 102433,
+   "Init_Win_bytes_backward": 164351
+  },
+  "labels": {
+   "BENIGN": 288566,
+   "Infiltration": 36
+  },
+  "t_min": "2017-07-06 13:00:00",
+  "t_max": "2017-07-06 17:04:00"
+ },
+ {
+  "file": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+  "raw_rows": 286467,
+  "blank_rows": 0,
+  "rows": 286467,
+  "cols": 85,
+  "nan": {
+   "Flow Bytes/s": 15
+  },
+  "posinf": {
+   "Flow Bytes/s": 356,
+   "Flow Packets/s": 371
+  },
+  "neginf": {},
+  "negative": {
+   "Flow Duration": 36,
+   "Flow Bytes/s": 36,
+   "Flow Packets/s": 36,
+   "Flow IAT Mean": 36,
+   "Flow IAT Max": 36,
+   "Flow IAT Min": 176,
+   "Init_Win_bytes_forward": 60210,
+   "Init_Win_bytes_backward": 76942
+  },
+  "labels": {
+   "PortScan": 158930,
+   "BENIGN": 127537
+  },
+  "t_min": "2017-07-07 13:00:00",
+  "t_max": "2017-07-07 15:29:00"
+ },
+ {
+  "file": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+  "raw_rows": 225745,
+  "blank_rows": 0,
+  "rows": 225745,
+  "cols": 85,
+  "nan": {
+   "Flow Bytes/s": 4
+  },
+  "posinf": {
+   "Flow Bytes/s": 30,
+   "Flow Packets/s": 34
+  },
+  "neginf": {},
+  "negative": {
+   "Flow Duration": 2,
+   "Flow Bytes/s": 2,
+   "Flow Packets/s": 2,
+   "Flow IAT Mean": 2,
+   "Flow IAT Max": 2,
+   "Flow IAT Min": 108,
+   "Fwd IAT Min": 6,
+   "Init_Win_bytes_forward": 32925,
+   "Init_Win_bytes_backward": 88299
+  },
+  "labels": {
+   "DDoS": 128027,
+   "BENIGN": 97718
+  },
+  "t_min": "2017-07-07 15:30:00",
+  "t_max": "2017-07-07 17:02:00"
+ },
+ {
+  "file": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+  "raw_rows": 458968,
+  "blank_rows": 288602,
+  "rows": 170366,
+  "cols": 85,
+  "nan": {
+   "Flow Bytes/s": 20
+  },
+  "posinf": {
+   "Flow Bytes/s": 115,
+   "Flow Packets/s": 135
+  },
+  "neginf": {},
+  "negative": {
+   "Flow Duration": 11,
+   "Flow Bytes/s": 10,
+   "Flow Packets/s": 11,
+   "Flow IAT Mean": 11,
+   "Flow IAT Max": 11,
+   "Flow IAT Min": 263,
+   "Init_Win_bytes_forward": 81911,
+   "Init_Win_bytes_backward": 102373
+  },
+  "labels": {
+   "BENIGN": 168186,
+   "Web Attack - Brute Force": 1507,
+   "Web Attack - XSS": 652,
+   "Web Attack - Sql Injection": 21
+  },
+  "t_min": "2017-07-06 08:59:00",
+  "t_max": "2017-07-06 12:59:00"
+ },
+ {
+  "file": "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+  "raw_rows": 191033,
+  "blank_rows": 0,
+  "rows": 191033,
+  "cols": 85,
+  "nan": {
+   "Flow Bytes/s": 28
+  },
+  "posinf": {
+   "Flow Bytes/s": 94,
+   "Flow Packets/s": 122
+  },
+  "neginf": {},
+  "negative": {
+   "Flow Duration": 9,
+   "Flow Bytes/s": 8,
+   "Flow Packets/s": 9,
+   "Flow IAT Mean": 9,
+   "Flow IAT Max": 9,
+   "Flow IAT Min": 225,
+   "Init_Win_bytes_forward": 95834,
+   "Init_Win_bytes_backward": 118419
+  },
+  "labels": {
+   "BENIGN": 189067,
+   "Bot": 1966
+  },
+  "t_min": "2017-07-07 08:59:00",
+  "t_max": "2017-07-07 12:59:00"
+ }
+]

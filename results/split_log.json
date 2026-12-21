@@ -1,0 +1,92 @@
+{
+ "rows_loaded": 2830743,
+ "dup_feature_label": 596276,
+ "dup_after_column_drop": 189150,
+ "purged": {
+  "train": 0,
+  "val": 33973,
+  "test": 28835
+ },
+ "purged_attacks": {
+  "train": 0,
+  "val": 28219,
+  "test": 22919
+ },
+ "overlap": {
+  "train|val": {
+   "session_keys": 0,
+   "capture_minutes": 0,
+   "feature_vectors": 66
+  },
+  "train|test": {
+   "session_keys": 0,
+   "capture_minutes": 0,
+   "feature_vectors": 86
+  },
+  "train|shift": {
+   "session_keys": 0,
+   "capture_minutes": 0,
+   "feature_vectors": 277
+  },
+  "val|test": {
+   "session_keys": 0,
+   "capture_minutes": 0,
+   "feature_vectors": 0
+  },
+  "val|shift": {
+   "session_keys": 0,
+   "capture_minutes": 0,
+   "feature_vectors": 1
+  },
+  "test|shift": {
+   "session_keys": 0,
+   "capture_minutes": 0,
+   "feature_vectors": 1
+  }
+ },
+ "recycled_5tuples": {
+  "train|val": 34247,
+  "train|test": 32312,
+  "train|shift": 0,
+  "val|test": 15847,
+  "val|shift": 0,
+  "test|shift": 0
+ },
+ "unique_keys": {
+  "train": {
+   "sessions": 806134,
+   "minutes": 1275
+  },
+  "val": {
+   "sessions": 193852,
+   "minutes": 326
+  },
+  "test": {
+   "sessions": 193308,
+   "minutes": 369
+  },
+  "shift": {
+   "sessions": 310977,
+   "minutes": 484
+  }
+ },
+ "imputed_cells": {
+  "train": 100,
+  "val": 0,
+  "test": 10,
+  "shift": 22
+ },
+ "n_features": 51,
+ "sizes": {
+  "train": 1083662,
+  "val": 224049,
+  "test": 225732,
+  "shift": 449066
+ },
+ "attack_rate": {
+  "train": 0.1333912234626664,
+  "val": 0.01819244897321568,
+  "test": 0.01931493984016444,
+  "shift": 0.29236682358495186
+ }
+}

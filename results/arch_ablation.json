@@ -1,0 +1,56 @@
+[
+ {
+  "variant": "residual + cosine (final model)",
+  "seed": 42,
+  "val_pr_auc": 0.9973081318354211,
+  "best_epoch": 9
+ },
+ {
+  "variant": "residual + cosine (final model)",
+  "seed": 1024,
+  "val_pr_auc": 0.9971451412002938,
+  "best_epoch": 10
+ },
+ {
+  "variant": "residual + cosine (final model)",
+  "seed": 2026,
+  "val_pr_auc": 0.997222246796369,
+  "best_epoch": 8
+ },
+ {
+  "variant": "no residual connection",
+  "seed": 42,
+  "val_pr_auc": 0.9963031992865403,
+  "best_epoch": 6
+ },
+ {
+  "variant": "no residual connection",
+  "seed": 1024,
+  "val_pr_auc": 0.997357601296752,
+  "best_epoch": 13
+ },
+ {
+  "variant": "no residual connection",
+  "seed": 2026,
+  "val_pr_auc": 0.9961839039305556,
+  "best_epoch": 8
+ },
+ {
+  "variant": "constant learning rate",
+  "seed": 42,
+  "val_pr_auc": 0.9977454285857732,
+  "best_epoch": 10
+ },
+ {
+  "variant": "constant learning rate",
+  "seed": 1024,
+  "val_pr_auc": 0.9973362500107967,
+  "best_epoch": 10
+ },
+ {
+  "variant": "constant learning rate",
+  "seed": 2026,
+  "val_pr_auc": 0.9974986013608778,
+  "best_epoch": 7
+ }
+]
