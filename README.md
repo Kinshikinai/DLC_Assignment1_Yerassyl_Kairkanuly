@@ -81,10 +81,7 @@ the last digits and the epoch chosen by early stopping. Setting `RERUN = True` i
 | `tests/` | checks of the split, threshold, preprocessing and saved results |
 | `results/`, `figures/` | numbers and figures used in the report |
 
-## References and AI use
+## References
 
 I. Sharafaldin, A. H. Lashkari, A. A. Ghorbani, "Toward Generating a New Intrusion Detection Dataset and
 Intrusion Traffic Characterization", ICISSP 2018.
-
-Generative AI (Claude Code by Anthropic) was used to write the code, run the experiments and draft the
-report. See the disclosure section of the report.
